@@ -23,7 +23,8 @@
         </activity>
 
         <activity
-            android:name=".UseTemplateActivity" />
+            android:name=".UseTemplateActivity"
+            android:excludeFromRecents="true" />
 
         <service
             android:name=".SelectTemplateService"
