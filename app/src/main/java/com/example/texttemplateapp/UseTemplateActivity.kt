@@ -30,9 +30,11 @@ class UseTemplateActivity : ComponentActivity() {
         viewModel = ViewModelProvider(this)[
             TemplateViewModel::class.java
         ]
-        viewModel.loadTemplate(
-            "こんにちは、{name}。\n好きなゲームは {game} です。"
-        )
+        val templateName =
+            intent.getStringExtra(
+                "template_text"
+            )
+        viewModel.loadTemplate(templateName.toString())
 
         // プレースホルダー入力欄生成
         val container = findViewById<LinearLayout>(R.id.container)
